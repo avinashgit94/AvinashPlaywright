@@ -1,0 +1,37 @@
+[
+    {
+        "testID": 1,
+        "name": "Avinash",
+        "email": "avinashemail",
+        "password": "Goutam",
+        "courses": "JS",
+        "gender": "Male",
+        "state": "Goa",
+        "hobbies": ["Playing","Reading","Swimming"]
+
+    },
+
+    {
+        "testID": 2,
+        "name": "Swati",
+        "email": "swatiemail",
+        "password": "Goutam",
+        "courses": "JAVA",
+        "gender": "Female",
+        "state": "Odisha",
+        "hobbies": ["Playing","Reading","Swimming"]
+
+    },
+
+    { 
+        "testID": 3,
+        "name": "RAJA",
+        "email": "rajaemail",
+        "password": "Sharma",
+        "courses": "Python",
+        "gender": "Male",
+        "state": "Odisha",
+        "hobbies": ["Playing","Reading"]
+
+    }
+]

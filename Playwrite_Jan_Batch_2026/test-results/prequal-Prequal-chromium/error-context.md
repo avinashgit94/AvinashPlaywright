@@ -1,0 +1,181 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link [ref=e10] [cursor=pointer]:
+        - /url: https://ygrene.com/
+        - img [ref=e11]
+      - list [ref=e13]:
+        - listitem:
+          - generic: Project
+        - listitem:
+          - generic: Owner
+        - listitem:
+          - generic: Review
+      - generic [ref=e16]:
+        - button "eng" [ref=e17]:
+          - generic [ref=e18]:
+            - img [ref=e20]
+            - text: eng
+        - button [ref=e24] [cursor=pointer]:
+          - img [ref=e27]
+        - button [ref=e31] [cursor=pointer]:
+          - link [ref=e33]:
+            - /url: tel:866-634-1358
+            - img [ref=e35]
+        - button [ref=e37] [cursor=pointer]:
+          - img [ref=e40]
+    - generic [ref=e43]:
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - paragraph [ref=e47]: Let's get started
+          - paragraph [ref=e48]: Complete your application in just three easy steps
+          - paragraph [ref=e49]: 14213 SW 120TH CT, 1-11, MIAMI
+          - paragraph [ref=e51]: This application will not affect your credit score.
+        - generic [ref=e55]:
+          - button "1. Project Details" [expanded] [ref=e56] [cursor=pointer]:
+            - generic [ref=e58]:
+              - generic [ref=e60]: "1."
+              - text: Project Details
+          - region "1. Project Details" [ref=e63]:
+            - generic [ref=e64]:
+              - generic [ref=e66]: Choose your improvement project, preferred financing term, and other options.
+              - button "Add" [ref=e71] [cursor=pointer]:
+                - generic [ref=e72]:
+                  - img [ref=e75]
+                  - generic [ref=e79]: Add
+        - generic [ref=e82]:
+          - img [ref=e84]
+          - generic [ref=e86]:
+            - paragraph [ref=e87]: Questions about PACE?
+            - paragraph [ref=e88]:
+              - text: Learn more about financing eligibility, underwriting criteria, fees and repayment terms. Download and review the PACE Program Guidelines.
+              - link "English" [ref=e89] [cursor=pointer]:
+                - /url: https://ygrene.s3.amazonaws.com/district_cms_asset/file/GDKZAX/Program_Guidelines_-_CEGC.pdf
+              - text: or
+              - link "Español" [ref=e90] [cursor=pointer]:
+                - /url: https://ygrene.s3.amazonaws.com/district_cms_asset/file/spanish/GDKZAX/Program_Guidelines_-_CEGC.pdf
+              - text: .
+      - button "Continue" [ref=e94] [cursor=pointer]:
+        - generic [ref=e95]: Continue
+        - img [ref=e97]
+  - generic [ref=e103]:
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - img [ref=e109]
+        - paragraph [ref=e112]: Project Details
+      - button [ref=e114] [cursor=pointer]:
+        - img [ref=e116]
+    - generic [ref=e121]:
+      - generic [ref=e123]:
+        - generic [ref=e128]: What project are you interested in?
+        - generic [ref=e130]: Your project can have multiple improvements. Select only the primary type here.
+        - radiogroup [ref=e132]:
+          - generic [ref=e134]:
+            - radio "Heating & Cooling" [checked] [ref=e137] [cursor=pointer]
+            - generic [ref=e141]: Heating & Cooling
+          - generic [ref=e143]:
+            - radio "Solar" [ref=e146] [cursor=pointer]
+            - generic [ref=e149]: Solar
+          - generic [ref=e151]:
+            - radio "Windows & Doors" [ref=e154] [cursor=pointer]
+            - generic [ref=e157]: Windows & Doors
+          - generic [ref=e159]:
+            - radio "Roofing" [ref=e162] [cursor=pointer]
+            - generic [ref=e165]: Roofing
+          - generic [ref=e167]:
+            - radio "Insulation" [ref=e170] [cursor=pointer]
+            - generic [ref=e173]: Insulation
+          - generic [ref=e175]:
+            - radio "Water Heaters" [ref=e178] [cursor=pointer]
+            - generic [ref=e181]: Water Heaters
+          - generic [ref=e183]:
+            - radio "Generators" [ref=e186] [cursor=pointer]
+            - generic [ref=e189]: Generators
+          - generic [ref=e191]:
+            - radio "Sewage System" [ref=e194] [cursor=pointer]
+            - generic [ref=e197]: Sewage System
+          - generic [ref=e199]:
+            - radio "Septic" [ref=e202] [cursor=pointer]
+            - generic [ref=e205]: Septic
+          - generic [ref=e207]:
+            - radio "Other" [ref=e210] [cursor=pointer]
+            - generic [ref=e213]: Other
+      - generic [ref=e214]:
+        - generic [ref=e219]: When will your project start?
+        - generic [ref=e221]: Not sure? Choose the best option.
+        - radiogroup [ref=e224]:
+          - generic [ref=e226]:
+            - radio "Now" [checked] [ref=e229] [cursor=pointer]
+            - generic [ref=e233]: Now
+          - generic [ref=e235]:
+            - radio "Weeks" [ref=e238] [cursor=pointer]
+            - generic [ref=e241]: Weeks
+          - generic [ref=e243]:
+            - radio "Months" [ref=e246] [cursor=pointer]
+            - generic [ref=e249]: Months
+          - generic [ref=e251]:
+            - radio "Work Started" [ref=e254] [cursor=pointer]
+            - generic [ref=e257]: Work Started
+          - generic [ref=e259]:
+            - radio "Refinance Completed Work" [ref=e262] [cursor=pointer]
+            - generic [ref=e265]: Refinance Completed Work
+      - generic [ref=e266]:
+        - generic [ref=e267]:
+          - generic [ref=e272]: What amount do you want to finance?
+          - generic [ref=e274]: Not sure? Enter an approximate amount.
+          - generic [ref=e279]:
+            - generic [ref=e280]:
+              - text: Estimated Project Cost
+              - generic [ref=e281]: "*"
+            - textbox "Estimated Project Cost" [ref=e282]: $20,000
+        - generic [ref=e284]:
+          - generic [ref=e288]:
+            - generic [ref=e289]: What is your preferred financing term?
+            - img [ref=e292]
+          - generic [ref=e295]: Choose shortest term for the least amount of the interest paid over the term of the financing. Choose longest term for the lowest payment.
+          - radiogroup [ref=e297]:
+            - generic [ref=e299]:
+              - radio "Shortest term" [ref=e302] [cursor=pointer]
+              - generic [ref=e305]: Shortest term
+            - generic [ref=e307]:
+              - radio "Longest term" [checked] [ref=e310] [cursor=pointer]
+              - generic [ref=e314]: Longest term
+            - generic [ref=e316]:
+              - radio "I'm not sure" [ref=e319] [cursor=pointer]
+              - generic [ref=e322]: I'm not sure
+      - generic [ref=e323]:
+        - generic [ref=e328]: Is this project an emergency?
+        - generic [ref=e330]: These projects are emergency or immediate, necessary repairs to protect you or your property. Subject to Ygrene review and approval.
+        - radiogroup [ref=e333]:
+          - generic [ref=e335]:
+            - radio "Yes" [ref=e338] [cursor=pointer]
+            - generic [ref=e341]: "Yes"
+          - generic [ref=e343]:
+            - radio "No" [checked] [ref=e346] [cursor=pointer]
+            - generic [ref=e350]: "No"
+      - generic [ref=e351]:
+        - generic [ref=e356]: Do you have a contractor for your project?
+        - generic [ref=e357]:
+          - radiogroup [ref=e359]:
+            - generic [ref=e361]:
+              - radio "Yes" [checked] [ref=e364] [cursor=pointer]
+              - generic [ref=e368]: "Yes"
+            - generic [ref=e370]:
+              - radio "No" [ref=e373] [cursor=pointer]
+              - generic [ref=e376]: "No"
+          - generic [ref=e380]:
+            - generic [ref=e381]:
+              - generic [ref=e382]: Contractor Name
+              - textbox "Contractor Name" [active] [ref=e383]: Avi
+            - img [ref=e387]
+    - generic [ref=e391]:
+      - button "Cancel" [ref=e393] [cursor=pointer]:
+        - generic [ref=e394]: Cancel
+        - img [ref=e396]
+      - button "Done" [ref=e400] [cursor=pointer]:
+        - generic [ref=e401]: Done
+        - img [ref=e403]
+```
