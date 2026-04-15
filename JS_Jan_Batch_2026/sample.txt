@@ -1,0 +1,1 @@
+This is sample text file for JS code and we will read this using JS code.
